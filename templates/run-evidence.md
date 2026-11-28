@@ -90,7 +90,7 @@
 
 - FACTS: один тест завершився успішно; фактичний output — `1 passed (9.6s)`.
 - WARNING: Node вивів попередження про `NO_COLOR` та `FORCE_COLOR`.
-- DECISION: очікує `ACCEPT` або `STOP`.
+- DECISION: `ACCEPT` — підтверджено людиною 2026-11-28.
 
 | Елемент | Джерело |
 |---|---|
@@ -99,3 +99,4 @@
 | Locators | CLI snapshot і locator inspection |
 | Очікуваний результат | Постановка завдання; перевірений UI після додавання |
 | Run result | Фактичний terminal output Playwright Test |
+
